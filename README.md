@@ -21,5 +21,10 @@
 ### 📫 How to reach me
 - **GitHub:**  You are here!
 - **Bilibili** https://b23.tv/IbnAGHL
+
+### 📦 Archives
+- [2026-12] **KDE Linux Maintenance Plasmoid** 
+- [2026-12] **LiDAR Edge Comm** 
+- [2026-11] **Vibe Coding** 
 ---
 *⭐️ From [StevenEnder](https://github.com/StevenEnder)*
