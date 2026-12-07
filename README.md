@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Steven! 👋
 
-<!--
-**StevenEnder/StevenEnder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Talk is cheap. Show me the code." —— Linus Torvalds
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+- 🎓 Freshman at **Harbin Institute of Technology (HIT)**, majoring in Future City.
+- 💻 **Linux Enthusiast** & **KDE Plasma Developer**.
+- 🚀 Currently diving into **Edge Computing** and **LiDAR Data Processing**.
+- 🛠️ Love building tools that solve real-world problems (Vibe Coding with AI).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚙️ Tech Stack
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![KDE](https://img.shields.io/badge/KDE-1D99F3?style=for-the-badge&logo=kde&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+### 🚀 Featured Projects
+- 🖥️ **[KDE-Linux-Maintenance-plasmoid](你的仓库链接)** - A system monitoring and digital wellbeing widget for KDE Plasma 6.
+
+### 📫 How to reach me
+- **GitHub:** You are here!
+
+---
+*⭐️ From [StevenEnder](https://github.com/StevenEnder)*
