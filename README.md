@@ -8,7 +8,7 @@
 - 🚀 Currently diving into **Edge Computing** and **LiDAR Data Processing**.
 - 🛠️ Love building tools that solve real-world problems (Vibe Coding with AI).
 ### ❤️ My Mind
-> When I share my major to other classmates, they said that I have entered a **deep trouble**.
+> When I share my major to other classmates, they said that I have entered a **Tough Path**.
 
 However, I want to use my actions to prove that **the track of life should be defined by myself**!
 ### ⚙️ Tech Stack
