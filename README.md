@@ -1,5 +1,7 @@
 # Hi there, I'm Steven! 👋
 
+[中文](./README.zh-CN.md)
+
 > "Talk is cheap. Show me the code." —— Linus Torvalds
 
 ### 👨‍💻 About Me
