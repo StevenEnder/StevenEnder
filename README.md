@@ -21,6 +21,8 @@ However, I want to use my actions to prove that **the track of life should be de
 ### 🚀 Featured Projects
 - 🖥️ **[KDE-Linux-Maintenance-plasmoid](你的仓库链接)** - A system monitoring and digital wellbeing widget for KDE Plasma 6.
 
+> Also serves as my control panel for LiDAR edge nodes.
+
 ### 📫 How to reach me
 - **GitHub:**  You are here!
 - **Bilibili** https://b23.tv/IbnAGHL
