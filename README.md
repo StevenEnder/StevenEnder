@@ -19,7 +19,7 @@
 - 🖥️ **[KDE-Linux-Maintenance-plasmoid](你的仓库链接)** - A system monitoring and digital wellbeing widget for KDE Plasma 6.
 
 ### 📫 How to reach me
-- **GitHub:** You are here!
-
+- **GitHub:**  You are here!
+- **Bilibili** https://b23.tv/IbnAGHL
 ---
 *⭐️ From [StevenEnder](https://github.com/StevenEnder)*
