@@ -9,7 +9,8 @@
 - 🛠️ Love building tools that solve real-world problems (Vibe Coding with AI).
 ### ❤️ My Mind
 > When I share my major to other classmates, they said that I have entered a **deep trouble**.
-However, I want to use my actions to proove that **the track of life should be defined by myself**!
+
+- However, I want to use my actions to proove that **the track of life should be defined by myself**!
 ### ⚙️ Tech Stack
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![KDE](https://img.shields.io/badge/KDE-1D99F3?style=for-the-badge&logo=kde&logoColor=white)
