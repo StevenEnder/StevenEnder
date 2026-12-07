@@ -1,6 +1,6 @@
 # 嗨，我是 Steven！👋
 
-[English]README.md
+[English](./README.md)
 
 > “空谈无益，放码过来。” —— Linus Torvalds
 
