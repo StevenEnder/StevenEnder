@@ -25,7 +25,7 @@ However, I want to use my actions to prove that **the track of life should be de
 - Edge communication between LiDAR nodes
 - KDE Plasma 6 QML optimization
 ### 🚀 Featured Projects
-- 🖥️ **[KDE-Linux-Maintenance-plasmoid](你的仓库链接)** - A system monitoring and digital wellbeing widget for KDE Plasma 6.
+- 🖥️ **[KDE-Linux-Maintenance-plasmoid](https://github.com/StevenEnder/KDE-Linux-Maintenance-plasmoid)** - A system monitoring and digital wellbeing widget for KDE Plasma 6.
 
 > Also serves as my control panel for LiDAR edge nodes.
 
