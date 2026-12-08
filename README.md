@@ -26,7 +26,7 @@ However, I want to use my actions to prove that **the track of life should be de
 - KDE Plasma 6 QML optimization
 ### 🚀 Featured Projects
 - 🖥️ **[KDE-Linux-Maintenance-plasmoid](https://github.com/StevenEnder/KDE-Linux-Maintenance-plasmoid)** - A system monitoring and digital wellbeing widget for KDE Plasma 6.
-
+- 🖥️ **[Kithub](https://github.com/StevenEnder/Kithub)**-A native GitHub KDE Linux Client.
 > Also serves as my control panel for LiDAR edge nodes.
 
 📜 License: GPL-3.0 | Status: Active development｜PRIVATE
