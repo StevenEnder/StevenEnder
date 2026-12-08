@@ -29,6 +29,7 @@
 
 ### 🚀 代表项目
 - 🖥️ **[KDE-Linux-Maintenance-plasmoid](https://github.com/StevenEnder/KDE-Linux-Maintenance-plasmoid)** —— 一个面向 KDE Plasma 6 的系统监控与数字健康（digital wellbeing）小组件。
+- 🖥️ **[Kithub](https://github.com/StevenEnder/Kithub)** -适用于运行KDE桌面环境的GitHub Linux原生客户端
 
 > 它同时也是我管理激光雷达边缘节点的控制面板。
 
